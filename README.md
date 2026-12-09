@@ -1,4 +1,3 @@
-[README_lsv-learning-app.md](https://github.com/user-attachments/files/36075053/README_lsv-learning-app.md)
 # Aprendo LSV — Venezuelan Sign Language (LSV) Learning App
 
 A desktop application for learning the finger-spelled alphabet (dactylology) of the **Lengua de Señas Venezolana (LSV)**. Students practice the 27 letters of the Venezuelan manual alphabet — including **Ñ** — with real-time webcam sign recognition, animated tutorials, games and an educational chatbot.
